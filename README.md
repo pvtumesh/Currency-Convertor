@@ -1,8 +1,32 @@
-# React + Vite
+# 💱 Currency Converter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and user-friendly web application for fast and accurate currency conversion.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+👉 https://currencyconvertor-sand.vercel.app/
+
+## 🚀 Getting Started
+
+```bash id="k2p9wd"
+git clone https://github.com/pvtumesh/Currency-Convertor.git
+cd Currency-Convertor
+git branch -M main
+git push -u origin main
+```
+
+## ✨ Key Features
+
+* 🌍 Multiple currency support
+* ⚡ Real-time conversion
+* 🎯 Clean and responsive UI
+
+## 🛠️ Tech Stack
+
+* React
+* Tailwind CSS
+* JavaScript
+
+## 📄 License
+
+Open-source and free to use.
